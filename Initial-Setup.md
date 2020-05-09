@@ -1,4 +1,3 @@
-# Initial Setup
 Please note that initial setup is given for Mac OS/Ubuntu. Other platform can click on the link and follow the installation steps
 
 ## Basic Requirements
