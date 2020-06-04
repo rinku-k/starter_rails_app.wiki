@@ -31,7 +31,7 @@ This will create mainly -
 5. `rb` files where ruby logics resides
 
 ### Create Table
-Now we want table to be generated the schema of which is defined in `db/migrate/<time_stamp>_create_courses.rb` file
+Now we want table to be generated for the schema of which is defined in `db/migrate/<time_stamp>_create_courses.rb` file.
 Run
 ```bash
 rails db:migrate
@@ -47,7 +47,7 @@ rails s
 ```
 Now visit [http://localhost:3000/courses](http://localhost:3000/courses). You will be able to see a interface where you can create/update/read/delete data.
 
-Now you have created a table courses and connected it to view through api. We will get into details of the code flow further in the course. You can close your server by using `Ctrl + C`
+Now you have created table `courses` and connected it to view through api. We will get into details of the code flow further in the course. You can close your server by using `Ctrl + C`
 
 ## Push code to Github (recommended)
 Make sure you are logged in to Github CLI [https://help.github.com/en/github/getting-started-with-github/set-up-git](https://help.github.com/en/github/getting-started-with-github/set-up-git) 
@@ -56,7 +56,7 @@ git init
 git add .
 git commit -m "initial commit"
 ```
-Now go to Github and create a new repo. Now add the following (you can see these commands in github website)
+Now go to Github and create a new repo. Now add the following (you can see these commands in GitHub website)
 ```bash
 git remote add origin <SSH URL>
 git push -u origin master
