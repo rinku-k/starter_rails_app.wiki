@@ -61,3 +61,18 @@ Now go to Github and create a new repo. Now add the following (you can see these
 git remote add origin <SSH URL>
 git push -u origin master
 ```
+
+## Push code to Heroku (optional)
+```bash
+git push heroku master
+```
+If you run into error try -
+```bash
+heroku buildpacks:set https://github.com/bundler/heroku-buildpack-bundler2
+git push heroku master
+```
+Run migration in remote server and open the application.
+```bash
+heroku run rails db:migrate
+heroku open
+```
